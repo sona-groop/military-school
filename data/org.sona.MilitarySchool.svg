@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Military School</title>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#2f4019"/>
+  <path d="M128 34 L210 62 V130 C210 180 172 208 128 226 C84 208 46 180 46 130 V62 Z" fill="#f3f0dc" stroke="#e9b92c" stroke-width="8"/>
+  <path d="M128 62 L141 98 L179 99 L149 122 L159 158 L128 137 L97 158 L107 122 L77 99 L115 98 Z" fill="#b3202c"/>
+  <path d="M84 168 L128 190 L172 168 M94 186 L128 203 L162 186" fill="none" stroke="#22397a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

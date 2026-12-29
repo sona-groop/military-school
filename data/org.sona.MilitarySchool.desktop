@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Military School
+Comment=Four years of military school, field training, boot camp and a guide to emergencies. An accessible audio game with quizzes and exams.
+Exec=military-school
+Icon=org.sona.MilitarySchool
+Terminal=false
+Categories=Game;Education;
+Keywords=military;school;boot camp;cadet;emergency;first aid;quiz;audio game;accessible;blind;

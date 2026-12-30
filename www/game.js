@@ -15,7 +15,7 @@
 // "after" is a sound that waits for the words before it. G.pv changes whenever the page changes.
 "use strict";
 var MS = (function () {
-var VERSION = "1.0.0", NAME = "Military School", D = MSD, C = MSC, E = MSE;
+var VERSION = "1.0.1", NAME = "Military School", D = MSD, C = MSC, E = MSE;
 var PASS = 0.7;
 var STAGES = {
   school: { name: "Military School", exam: "The final exam", n: 40, who: "colonel" },
